@@ -12,7 +12,7 @@ const TabelaImc =(resultado)=>{
     }else if(resultado > 18 && resultado <25){
         return(
             <>
-            <td>Peso norma</td>
+            <td>Peso normal</td>
             <td>18 - 25.9</td>
             </>
         );
