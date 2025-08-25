@@ -4,6 +4,7 @@
     --bgColor1:#030436;
     --bgColor2:#2d30f0;
     --bgColor3:#f1e9e9;
+    --bgColor4:#00ffff;
 }
 
 *{
@@ -16,7 +17,7 @@
     height:100vh;
     display:flex;
     flex-direction:column;
-    aling-items:center;
+    align-items:center;
     justify-content:center;
 }
 //responsividade
